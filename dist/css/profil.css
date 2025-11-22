@@ -1,0 +1,102 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  font-family: "Poppins", serif;
+}
+
+.container {
+  width: 80%;
+  margin-inline: auto;
+}
+
+@media (max-width: 992px) {
+  .container {
+    width: 90%;
+  }
+}
+
+/* Baground */
+.page {
+  width: 100%;
+  border-radius: 25px;
+  padding: 100px 20px;
+  color: rgb(245, 246, 240);
+  background-image:
+  linear-gradient(rgba(0, 0, 0, 0.697), rgba(0, 0, 0, 0.5)), url(/sekolahku/assets/images/drone.jpg);
+  background-size: cover;
+  background-position: center;
+}
+/* Baground */
+
+/* Link Hreff */
+.page a {
+  display: inline-block;
+  align-items: center;
+  text-align: center;
+  text-decoration: none;
+  padding: 10px 25px;
+  background-color: #045739;
+  color: #fff;
+  border-radius: 20px;
+  font-size: 18px;
+  padding-top: none;
+
+}
+
+.page a:hover {
+  background-color: #05b477;
+}
+/* Link Hreff */
+
+/* Profil Pesantren */
+.Tentang-box {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+  padding-top: 20px;
+}
+
+.Tentang-box img {
+  height: 100%;
+  width: 100%;
+  border-radius: 0px;
+  object-fit: cover;
+  max-width: 100%;
+  height: auto;
+}
+
+.Tentang-box h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+  color: #e3f0eb;
+}
+
+.Tentang-box p {
+  line-height: 1,5;
+  text-align: justify;
+}
+
+.Tentang .info {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding-top: 50px;
+  text-align: center;
+}
+
+.Tentang .info h2 span {
+  font-size: 40px;
+  color: #045739; 
+}
+
+@media (max-width: 768px) {
+  .Tentang-box {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Styling khusus profil.html */
